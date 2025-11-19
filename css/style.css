@@ -1,0 +1,287 @@
+ /* /* @import 'nullstyle.scss';
+.example-block{
+font-size: 50px;
+margin: 20px;
+border: 20px solid black;
+visibility: hidden;
+
+}
+.example-string{
+    font-size: 40px;
+    outline: 5px solid #000;
+}
+.example-image{
+    height: 500px;
+    width: 500px;
+margin: 0 0 0 30%;
+border-radius: 20%;
+overflow: hidden;
+}
+.test{
+font-size: 30px;
+height: 100px;
+width: 100px;
+border: 1px solid black;
+overflow: hidden;
+}  
+
+
+
+
+
+@import "nullstyle.scss";
+body{
+padding: 30px;
+background-color: greenyellow;
+}
+.travel{
+text-align: center;
+font-size: 10px;
+font-weight: bolder;
+opacity: 0.5;
+}
+.text{
+width: 300px;
+font-size: 10px;
+font-weight: bolder;
+}
+.img{
+text-align: center;
+margin: 30px 0 0 0;
+}
+img{
+    border-radius: 30%;
+}
+.text_2{
+font-size: 15px;
+width: 500px;
+margin: 30px 0 0 550px;
+}
+.list{
+font-size: 15px;
+margin: 30px 0 0 550px;
+
+}
+ul{
+    list-style: none;
+}
+.list li{
+background: url(../img/speed.jpg) 0 0/45% no-repeat;
+margin: 0 0 10px 0;
+}
+.fz{
+    font-size: 20px
+}
+.italic{
+font-style: italic;
+color: aqua;
+}
+.fw{
+    font-weight: bold;
+}
+.line{
+text-decoration: line-through;
+opacity: 0.8;
+}
+.block{
+width: 100px;
+padding: 5px;
+background: aquamarine;
+margin: 30px 0 0 550px;
+border: 3px solid blue;
+border-radius: 20px;
+} */
+
+/* 
+@import "nullstyle.scss";
+body{
+padding: 30px;
+
+}
+.list{
+font-size: 20px;
+margin: 0 0 0 400px;
+border: 1px solid green;
+}
+.list li{
+padding: 0 0 5px 0;
+background:url('../img/speed.jpg') 0 0 50% no-repeat;
+margin: 0 0 10px 0;
+}
+.list li:first-child{
+    text-decoration: line-through;
+}
+.list li:first-child:hover{
+    text-decoration: none;
+}
+.list li:last-child{
+    text-transform: uppercase;
+}
+.list li:last-child:hover{
+    text-transform: none;
+}
+.list li:nth-child(2){
+    font-weight: 700;
+}
+.list li:nth-child(2):hover{
+    color: aqua;
+    font-weight: normal;
+}
+.list li:nth-child(3){
+font-style: normal;
+}
+.textbutton{
+display: block;
+width: 200px;
+height: 50px;
+font-size: 18px;
+text-transform: uppercase;
+margin: 50px 0 0 420px;
+border-radius: 30px;
+background-color: blue;
+color: aliceblue;
+}
+.textbutton:hover{
+background-color: black;
+}
+.textbutton:active{
+    background-color: brown;
+}
+.textinput{
+width: 200px;
+height: 30px;
+margin: 50px 0 0 420px;
+border: 1px solid #456;
+}
+
+.textinput:focus{
+    box-shadow: 0 0 10px rgba(0, 255, 255,  0.8 )
+} */
+
+/* 
+@charset "UTF-8";
+@import 'nullstyle.scss';
+.wrapper {
+height: 100%;
+overflow: hidden;
+min-height: 100%;
+padding: 50px;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* 
+.block.row{
+display: flex;
+flex-direction: column-reverse;
+height: 50px;
+border: 20px solid #ace89a;
+margin: 0 0 20px 0;
+} */
+
+/* 
+.block__column{
+border: 20px solid brown;
+flex-basis: 300px; 
+flex-grow: 1;
+flex-shrink: 1;
+flex: 0 1 auto;
+}
+
+
+
+.block__column_2 {
+flex: 1 1 auto;
+}
+
+
+
+.block__item {
+background-color: aqua;
+padding: 30px 50px;
+font-size: 50px;
+color: cadetblue;
+font-weight: 700;
+text-align: center;
+} */
+
+
+
+/* 
+.block__row{
+display: flex;
+height: 100px;
+justify-content: space-between;
+align-items: baseline;
+border: 20px solid #ace89a;
+margin: 0 0 20px;
+} */
+
+
+
+/* 
+.block__row{
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+justify-content: space-around;
+justify-content: space-between;
+flex-direction: column;
+border: 20px solid #ece898;
+flex-wrap: wrap-reverse;
+align-items: center;
+}
+
+
+
+.block__column{
+border: 20px solid aquamarine;
+margin: 0 0 20px 0;
+flex-basis: 10%;
+flex-grow: 1;
+flex-shrink: 0;
+
+flex: 0 1 auto;
+}
+ */
+
+
+/* 
+.block__column_1{
+order: 3;    
+}
+.block__column_2{
+    order: 2;
+}
+.block__column_3{
+    order: 1;
+} */
+
+
+
+/* 
+.block__item{
+background-color: blue;
+padding: 30px 50px;
+font-size: 50px;
+color: #fff;
+font-weight: 700;
+}
+
+
+
+.block__item_1{
+background-color: burlywood;
+padding: 30px 50px;
+font-size: 50px;
+color: #fff;
+font-weight: 700;
+width: 500px;
+height: 200px;
+} */
+
+
+@import 'nullstyle.scss';
